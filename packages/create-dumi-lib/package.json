@@ -28,7 +28,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@umijs/utils": "^3.0.5"
+    "@umijs/utils": "^4.7.50"
   },
   "bin": {
     "create-dumi-lib": "bin/create-dumi-lib.js"
